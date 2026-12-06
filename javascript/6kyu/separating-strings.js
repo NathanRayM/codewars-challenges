@@ -1,5 +1,3 @@
-//separating-strings
-
 /*
 Description:
 Create a function that takes a string and separates it into a sequence of letters.
