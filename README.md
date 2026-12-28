@@ -9,6 +9,8 @@ This repository contains algorithm challenges I’ve completed on Codewars as pa
 I’m currently working through 8kyu → 6kyu problems, focusing on strengthening:
 
 - JavaScript fundamentals
+- Typescript fundamentals
+- SQL fundamentals
 - Problem-solving skills
 - Clean and readable code
 - Technical interview preparation
@@ -44,6 +46,8 @@ This repository reflects ongoing improvement and daily coding discipline.
 ## 🛠 Language
 
 - JavaScript (ES6+)
+- TypeScript
+- SQL
 
 ---
 
